@@ -1,12 +1,37 @@
-<<<<<<< HEAD
-# React + Vite
+# Wedding Invitation
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A beautiful, responsive wedding invitation website built with React and Vite.
 
-Currently, two official plugins are available:
+## Technologies Used
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-=======
-# wedding-invitation
->>>>>>> 79abce0d3fa1c8122bb38f741533d0e71f20b742
+- React
+- Vite
+- JavaScript
+- Framer Motion
+- Lucide React
+
+## Getting Started
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+## Project
+
+Wedding Invitation Website
+
+Created by Kamal.
