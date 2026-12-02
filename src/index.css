@@ -1,0 +1,295 @@
+/* ============================================================
+   Luxury Islamic Wedding Invitation — global theme
+   ============================================================ */
+
+:root {
+  --ivory: #FFF9F0;
+  --ivory-deep: #FBF3E4;
+  --beige: #EDE1CF;
+  --beige-deep: #E2D2B8;
+  --gold: #C6A15B;
+  --gold-deep: #A9823D;
+  --gold-soft: #D9BE8A;
+  --champagne: #E8D5B0;
+  --ink: #4A3B28;
+  --ink-soft: #7A6A52;
+  --cream-white: #FFFDF8;
+  --serif: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+  --script: 'Great Vibes', cursive;
+  --sans: 'Jost', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+body {
+  background: var(--ivory);
+  color: var(--ink);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#root {
+  overflow-x: clip;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* ---------- Typography helpers ---------- */
+
+.script {
+  font-family: var(--script);
+  font-weight: 400;
+  color: var(--gold-deep);
+  line-height: 1.25;
+}
+
+.serif {
+  font-family: var(--serif);
+}
+
+.section-eyebrow {
+  font-family: var(--sans);
+  text-transform: uppercase;
+  letter-spacing: 0.42em;
+  font-size: 0.68rem;
+  color: var(--gold-deep);
+  font-weight: 500;
+}
+
+.section-title {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: clamp(2rem, 6vw, 3rem);
+  color: var(--ink);
+  line-height: 1.15;
+}
+
+.section-sub {
+  font-family: var(--serif);
+  font-size: clamp(1.05rem, 3vw, 1.25rem);
+  color: var(--ink-soft);
+  font-style: italic;
+  line-height: 1.6;
+}
+
+/* ---------- Shared section shell ---------- */
+
+.lux-section {
+  position: relative;
+  padding: clamp(72px, 12vh, 130px) 24px;
+  overflow: hidden;
+}
+
+.lux-inner {
+  position: relative;
+  max-width: 1080px;
+  margin: 0 auto;
+  z-index: 2;
+}
+
+.lux-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 14px;
+  margin-bottom: clamp(40px, 7vh, 72px);
+}
+
+/* ---------- Buttons ---------- */
+
+.btn-gold {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: linear-gradient(135deg, var(--gold-soft), var(--gold) 55%, var(--gold-deep));
+  color: #FFFDF8;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 999px;
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 500;
+  text-decoration: none;
+  box-shadow: 0 10px 26px rgba(169, 130, 61, 0.35);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
+}
+
+.btn-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 32px rgba(169, 130, 61, 0.45);
+  filter: brightness(1.05);
+  color: #fff;
+}
+
+.btn-outline-gold {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: transparent;
+  color: var(--gold-deep);
+  border: 1px solid var(--gold);
+  padding: 13px 28px;
+  border-radius: 999px;
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 500;
+  transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+.btn-outline-gold:hover {
+  background: var(--gold);
+  color: #FFFDF8;
+  transform: translateY(-2px);
+}
+
+/* ---------- Card surfaces ---------- */
+
+.parchment-card {
+  background: linear-gradient(160deg, var(--cream-white), var(--ivory-deep));
+  border: 1px solid rgba(198, 161, 91, 0.4);
+  border-radius: 18px;
+  box-shadow:
+    0 20px 50px rgba(122, 96, 51, 0.14),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.6);
+  position: relative;
+}
+
+.gold-frame {
+  border: 1.5px solid rgba(198, 161, 91, 0.65);
+  border-radius: 14px;
+  box-shadow:
+    inset 0 0 0 4px var(--cream-white),
+    inset 0 0 0 5.5px rgba(198, 161, 91, 0.5);
+}
+
+/* ---------- Glowing gold accent ---------- */
+
+.gold-glow {
+  text-shadow:
+    0 0 18px rgba(214, 178, 106, 0.55),
+    0 1px 2px rgba(122, 86, 30, 0.35);
+}
+
+@keyframes softPulse {
+  0%, 100% { opacity: 0.55; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.06); }
+}
+
+/* ---------- Floating particles ---------- */
+
+@keyframes floatUp {
+  0% { transform: translate3d(0, 110%, 0) rotate(0deg); opacity: 0; }
+  10% { opacity: 0.9; }
+  90% { opacity: 0.5; }
+  100% { transform: translate3d(var(--drift, 20px), -12vh, 0) rotate(340deg); opacity: 0; }
+}
+
+.particle {
+  position: absolute;
+  bottom: -4vh;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, #F3E3C0, var(--gold));
+  box-shadow: 0 0 8px rgba(214, 178, 106, 0.8);
+  animation: floatUp linear infinite;
+  pointer-events: none;
+}
+
+@keyframes petalFall {
+  0% { transform: translate3d(0, -10%, 0) rotate(0deg); opacity: 0; }
+  8% { opacity: 0.85; }
+  100% { transform: translate3d(var(--sway, 40px), 112%, 0) rotate(320deg); opacity: 0; }
+}
+
+.petal {
+  position: absolute;
+  top: -6vh;
+  width: 16px;
+  height: 20px;
+  background: linear-gradient(135deg, #F7E8CF, var(--champagne));
+  border-radius: 80% 20% 70% 30% / 60% 40% 60% 40%;
+  opacity: 0;
+  animation: petalFall linear infinite;
+  pointer-events: none;
+  box-shadow: inset 0 0 4px rgba(198, 161, 91, 0.35);
+}
+
+/* ---------- Music button ---------- */
+
+.music-fab {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 60;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 1px solid rgba(198, 161, 91, 0.8);
+  background: radial-gradient(circle at 30% 25%, #FFFDF8, var(--ivory-deep));
+  color: var(--gold-deep);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 26px rgba(122, 96, 51, 0.28);
+  transition: transform 0.3s ease;
+}
+
+.music-fab:hover {
+  transform: scale(1.06);
+}
+
+.music-fab.playing {
+  animation: softPulse 2.6s ease-in-out infinite;
+  border-color: var(--gold);
+}
+
+.music-disc-spin {
+  animation: spin 5s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ---------- Scroll hint ---------- */
+
+@keyframes bobDown {
+  0%, 100% { transform: translateY(0); opacity: 0.75; }
+  50% { transform: translateY(7px); opacity: 1; }
+}
+
+/* ---------- Reduced motion ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .particle, .petal, .music-fab.playing, .music-disc-spin {
+    animation: none !important;
+  }
+}
